@@ -19,12 +19,16 @@ if page~='' and redis.call('SET',p..'view:'..id..':'..page,'1','NX','EX',30) the
 return 1`;
 export async function analytics(req,res,action) {
   const send=(code,data)=>{res.statusCode=code;res.setHeader('Content-Type','application/json');res.setHeader('Cache-Control','no-store');return res.end(JSON.stringify(data));};
-  const url=process.env.UPSTASH_REDIS_REST_URL, token=process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!url || !token) return send(503,{available:false});
+  const env=process.env;
+  const prefixName=env.UPSTASH_REDIS_REST_URL?.trim()&&env.UPSTASH_REDIS_REST_TOKEN?.trim()?'UPSTASH_REDIS_REST_':'KV_REST_API_';
+  const url=env[prefixName+'URL']?.trim(),token=env[prefixName+'TOKEN']?.trim();
+  function fail(reason){console.warn('analytics',action,reason);return send(503,{available:false,reason})}
+  if(!url||!token)return fail('missing_config');
+  if(!url.startsWith('https://'))return fail('invalid_url');
   const redis=async (command)=>{
-    const response=await fetch(url,{method:'POST',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify(command),signal:AbortSignal.timeout(5000)});
-    if(!response.ok) throw Error('Redis unavailable');
-    const data=await response.json(); if(data.error) throw Error('Redis command failed'); return data.result;
+    const response=await fetch(url,{redirect:'error',method:'POST',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify(command),signal:AbortSignal.timeout(5000)});
+    if(!response.ok) throw Error([401,403].includes(response.status)?'access_denied':response.status===429?'rate_limit':'redis_http');
+    const data=await response.json(); if(data.error) throw Error('command_failed'); return data.result;
   };
   try {
     const now=Date.now(), {days,week,month}=dates(now);
@@ -32,7 +36,7 @@ export async function analytics(req,res,action) {
       const allDays=Array.from({length:Math.max(30,month)},(_,i)=>new Date(now+7*3600000-i*86400000).toISOString().slice(0,10));
       const [total,online,counts,pages]=await Promise.all([redis(['GET',prefix+'total']),redis(['ZCOUNT',prefix+'online',now-60000,'+inf']),redis(['MGET',...allDays.map(d=>prefix+'day:'+d)]),redis(['HGETALL',prefix+'pages'])]);
       const nums=counts.map(x=>Number(x||0)); const sum=n=>nums.slice(0,n).reduce((a,b)=>a+b,0);
-      return send(200,{available:true,total:Number(total||0),online:Number(online),today:nums[0],yesterday:nums[1],week:sum(week),month:sum(month),days:days.map((date,i)=>({date,count:nums[i]})),pages});
+      return send(200,{available:true,total:Number(total||0),online:Number(online),today:nums[0],yesterday:nums[1],week:sum(week),month:sum(month),views:pages.reduce((n,x,i)=>i%2?n+Number(x):n,0),days:days.map((date,i)=>({date,count:nums[i]})),pages});
     }
     if(!['visit','heartbeat'].includes(action)||req.method!=='POST') return send(405,{available:false});
     if(req.headers.origin && new URL(req.headers.origin).host!==req.headers.host) return send(403,{available:false});
@@ -42,5 +46,5 @@ export async function analytics(req,res,action) {
     const allowed=await redis(['SET',prefix+'rate:'+body.id+':'+action+page,'1','NX','EX',3]);
     if(allowed) await redis(['EVAL',script,0,prefix,body.id,now,days[0],page]);
     return send(200,{available:true});
-  } catch {return send(503,{available:false});}
+  } catch(e){return fail(['access_denied','rate_limit','redis_http','command_failed'].includes(e.message)?e.message:'connection_failed')}
 }

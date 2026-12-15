@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import "./visitor.css";
 type Stats = {
   available: boolean;
-  total: number;
+  total: number;views?:number;
   online: number;
   today: number;
   yesterday: number;
@@ -35,28 +35,23 @@ async function request(action: string, page?: string) {
           cache: "no-store",
         },
   );
-  if (!response.ok) throw Error("Unavailable");
+  if (!response.ok) {const body=await response.json().catch(()=>({}));throw Error(body.reason||"Unavailable")}
   return response.json();
 }
 export function VisitorCounter({ path }: { path: string }) {
   const [stats, setStats] = useState<Stats | null>(null);
-  useEffect(() => {
-    if (
-      import.meta.env.MODE === "vercel" &&
-      document.visibilityState === "visible"
-    )
-      void request("visit", path).catch(() => {});
-  }, [path]);
-  useEffect(() => {
-    if (import.meta.env.MODE !== "vercel") return;
-    let active = true;
+  const [notice,msg]=useState("Đang tải thống kê…")
+  const [writeError,warn]=useState(false)
+  useEffect(()=>{
+    if(import.meta.env.MODE!=="vercel"&&import.meta.env.MODE!=="private-preview"){msg("Bộ đếm chỉ hoạt động trên máy chủ.");return}
+    let active=true,recorded=false;
     const refresh = async () => {
       if (document.hidden) return;
       try {
+        if(!recorded){try{await request("visit",path);recorded=true;if(active)warn(false)}catch{if(active)warn(true)}}
         const data = await request("stats");
         if (active) setStats(data.available ? data : null);
-      } catch {
-        if (active) setStats(null);
+      } catch(e) { if(active){setStats(null);msg(e instanceof Error&&e.message==="missing_config"?"Máy chủ chưa cấu hình bộ đếm.":"Chưa kết nối được bộ đếm. Hệ thống sẽ thử lại sau 10 giây.")}
       }
     };
     const beat = () => {
@@ -78,11 +73,11 @@ export function VisitorCounter({ path }: { path: string }) {
       clearInterval(b);
       document.removeEventListener("visibilitychange", visible);
     };
-  }, []);
+  }, [path]);
   const items = stats
     ? ([
         ["Đang trực tuyến", stats.online],
-        ["Tổng lượt truy cập", stats.total],
+        ["Tổng lượt truy cập", stats.total],["Lượt xem trang",stats.views??stats.pages.reduce((n,x,i)=>i%2?n+Number(x):n,0)],
         ["Hôm nay", stats.today],
         ["Hôm qua", stats.yesterday],
         ["Tuần này", stats.week],
@@ -109,7 +104,7 @@ export function VisitorCounter({ path }: { path: string }) {
           ))}
         </div>
       ) : (
-        <p>Thống kê trực tuyến chưa khả dụng.</p>
+        <p role="status">{notice}</p>
       )}
       {stats && (
         <details>
@@ -129,9 +124,9 @@ export function VisitorCounter({ path }: { path: string }) {
           )}
         </details>
       )}
-      <small>
+      {stats&&writeError&&<p>Chưa ghi được lượt xem này.</p>}{stats&&<small>
         Phiên truy cập ẩn danh · Cập nhật mỗi 10 giây · Giờ Việt Nam
-      </small>
+      </small>}
     </div>
   );
 }
