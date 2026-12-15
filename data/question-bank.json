@@ -1,0 +1,200 @@
+[
+  {
+    "id": "QA01",
+    "topic": "Khoa học lớp 5",
+    "related": "QT001",
+    "reference": "MedlinePlus • Fetal development",
+    "url": "https://medlineplus.gov/ency/article/002398.htm",
+    "question": "Hợp tử được tạo ra từ những tế bào nào?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA02",
+    "topic": "Khoa học lớp 5",
+    "related": "QT001",
+    "reference": "MedlinePlus • Fetal development",
+    "url": "https://medlineplus.gov/ency/article/002398.htm",
+    "question": "Phôi phát triển ở đâu trong cơ thể mẹ?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA03",
+    "topic": "Khoa học lớp 5",
+    "related": "QT001",
+    "reference": "MedlinePlus • Fetal development",
+    "url": "https://medlineplus.gov/ency/article/002398.htm",
+    "question": "Phôi và thai nhi khác nhau thế nào trong quá trình phát triển?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA04",
+    "topic": "Tuổi dậy thì",
+    "related": "QT009",
+    "reference": "MedlinePlus • Puberty",
+    "url": "https://medlineplus.gov/puberty.html",
+    "question": "Những thay đổi nào có thể xảy ra ở cả bạn nam và bạn nữ?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA05",
+    "topic": "Tuổi dậy thì",
+    "related": "QT009",
+    "reference": "MedlinePlus • Puberty",
+    "url": "https://medlineplus.gov/puberty.html",
+    "question": "Giọng nói có thể thay đổi ra sao trong tuổi dậy thì?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA06",
+    "topic": "Tuổi dậy thì",
+    "related": "QT009",
+    "reference": "MedlinePlus • Puberty",
+    "url": "https://medlineplus.gov/puberty.html",
+    "question": "Vì sao bài học tuổi dậy thì nhắc tới mụn và tăng chiều cao?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA07",
+    "topic": "Vệ sinh và chăm sóc sức khỏe",
+    "related": "QT004",
+    "reference": "CDC • About Handwashing",
+    "url": "https://www.cdc.gov/clean-hands/about/index.html",
+    "question": "Những phần nào của bàn tay hay bị bỏ quên khi rửa?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA08",
+    "topic": "Vệ sinh và chăm sóc sức khỏe",
+    "related": "QT004",
+    "reference": "CDC • About Handwashing",
+    "url": "https://www.cdc.gov/clean-hands/about/index.html",
+    "question": "Cần chà tay với xà phòng ít nhất bao lâu?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA09",
+    "topic": "Vệ sinh và chăm sóc sức khỏe",
+    "related": "QT004",
+    "reference": "CDC • About Handwashing",
+    "url": "https://www.cdc.gov/clean-hands/about/index.html",
+    "question": "Sau khi xả nước sạch, em làm khô tay thế nào?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA10",
+    "topic": "Kỹ năng tự bảo vệ",
+    "related": "QT022",
+    "reference": "UNICEF • How to keep your child safe online",
+    "url": "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online",
+    "question": "Nếu tin nhắn làm em sợ, em có thể nhờ ai?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA11",
+    "topic": "Kỹ năng tự bảo vệ",
+    "related": "QT022",
+    "reference": "UNICEF • How to keep your child safe online",
+    "url": "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online",
+    "question": "Người bắt nạt có thể là người quen không?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA12",
+    "topic": "Kỹ năng tự bảo vệ",
+    "related": "QT022",
+    "reference": "UNICEF • How to keep your child safe online",
+    "url": "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online",
+    "question": "Em có thể tập nói lời nhờ người lớn hỗ trợ như thế nào?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA13",
+    "topic": "An toàn học đường",
+    "related": "QT018",
+    "reference": "StopBullying.gov • What Is Bullying",
+    "url": "https://www.stopbullying.gov/bullying/what-is-bullying",
+    "question": "Vì sao cần xét sự chênh lệch sức mạnh khi tìm hiểu bắt nạt?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA14",
+    "topic": "An toàn học đường",
+    "related": "QT018",
+    "reference": "StopBullying.gov • What Is Bullying",
+    "url": "https://www.stopbullying.gov/bullying/what-is-bullying",
+    "question": "Bắt nạt bằng lời nói và cô lập bạn khác nhau thế nào?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA15",
+    "topic": "An toàn học đường",
+    "related": "QT018",
+    "reference": "StopBullying.gov • What Is Bullying",
+    "url": "https://www.stopbullying.gov/bullying/what-is-bullying",
+    "question": "Việc cố tình lan tin đồn có thể ảnh hưởng đến quan hệ trong lớp ra sao?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA16",
+    "topic": "An toàn trên Internet",
+    "related": "QT023",
+    "reference": "UNICEF • How to keep your child safe online",
+    "url": "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online",
+    "question": "Em nên xem lại cài đặt riêng tư nào trước khi đăng ảnh?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA17",
+    "topic": "An toàn trên Internet",
+    "related": "QT023",
+    "reference": "UNICEF • How to keep your child safe online",
+    "url": "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online",
+    "question": "Tại sao cần giữ kín mật khẩu ngay cả với bạn thân?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  },
+  {
+    "id": "QA18",
+    "topic": "An toàn trên Internet",
+    "related": "QT023",
+    "reference": "UNICEF • How to keep your child safe online",
+    "url": "https://www.unicef.org/parenting/child-care/keep-your-child-safe-online",
+    "question": "Máy ảnh trên thiết bị có thể để lộ thông tin gì trong phòng?",
+    "review": "pending",
+    "updated": "2026-12-12",
+    "version": "1.0"
+  }
+]

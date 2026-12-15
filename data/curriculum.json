@@ -1,0 +1,796 @@
+[
+  {
+    "id": 1,
+    "title": "Thành phần và vai trò của đất đối với cây trồng",
+    "theme": 1,
+    "sgk": "5–8",
+    "sgv": "23–26",
+    "goal": "Nêu thành phần của đất và giải thích vai trò đối với cây.",
+    "summary": "Đất chứa chất khoáng, mùn, nước và không khí. Tỉ lệ các thành phần thay đổi tùy loại đất. Đất giữ cây đứng vững; nước, không khí và chất dinh dưỡng trong đất giúp cây phát triển.",
+    "practice": "Quan sát bọt khí khi cho một ít đất sạch vào nước, dưới sự hướng dẫn của giáo viên.",
+    "sections": [
+      {
+        "title": "Thành phần đất",
+        "body": "Đất chứa chất khoáng, mùn, nước và không khí. Tỉ lệ các thành phần thay đổi tùy loại đất.",
+        "page": "5–6"
+      },
+      {
+        "title": "Vai trò của đất",
+        "body": "Đất giữ cây đứng vững; nước, không khí và chất dinh dưỡng trong đất giúp cây phát triển.",
+        "page": "7–8"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Bọt khí thoát ra khi cho đất vào nước cho thấy đất chứa gì?",
+        "choices": [
+          "Không khí",
+          "Đường",
+          "Muối"
+        ],
+        "correct": 0,
+        "explanation": "Đất chứa chất khoáng, mùn, nước và không khí. Tỉ lệ các thành phần thay đổi tùy loại đất."
+      },
+      {
+        "question": "Vì sao cần làm tơi đất?",
+        "choices": [
+          "Để đất thông thoáng hơn",
+          "Để cây mất nước",
+          "Để loại bỏ mọi chất khoáng"
+        ],
+        "correct": 0,
+        "explanation": "Đất giữ cây đứng vững; nước, không khí và chất dinh dưỡng trong đất giúp cây phát triển."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Ô nhiễm, xói mòn đất và bảo vệ môi trường đất",
+    "theme": 1,
+    "sgk": "9–13",
+    "sgv": "27–33",
+    "goal": "Nhận biết nguyên nhân, tác hại và cách hạn chế ô nhiễm, xói mòn đất.",
+    "summary": "Chất thải chưa xử lí và việc lạm dụng hóa chất có thể làm đất ô nhiễm, ảnh hưởng sinh vật và nguồn nước. Mưa, gió và mất lớp cây che phủ có thể làm mất đất mặt. Trồng cây, phủ cỏ và làm bờ kè giúp hạn chế xói mòn.",
+    "practice": "Phân loại rác tại nhà và cùng người lớn chăm sóc cây xanh.",
+    "sections": [
+      {
+        "title": "Ô nhiễm đất",
+        "body": "Chất thải chưa xử lí và việc lạm dụng hóa chất có thể làm đất ô nhiễm, ảnh hưởng sinh vật và nguồn nước.",
+        "page": "9–11"
+      },
+      {
+        "title": "Xói mòn và bảo vệ đất",
+        "body": "Mưa, gió và mất lớp cây che phủ có thể làm mất đất mặt. Trồng cây, phủ cỏ và làm bờ kè giúp hạn chế xói mòn.",
+        "page": "11–13"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Việc nào giúp giảm ô nhiễm đất?",
+        "choices": [
+          "Đổ dầu thải xuống đất",
+          "Xử lí chất thải đúng cách",
+          "Vứt pin ra vườn"
+        ],
+        "correct": 1,
+        "explanation": "Chất thải chưa xử lí và việc lạm dụng hóa chất có thể làm đất ô nhiễm, ảnh hưởng sinh vật và nguồn nước."
+      },
+      {
+        "question": "Vì sao trồng cây giúp chống xói mòn?",
+        "choices": [
+          "Rễ giữ đất",
+          "Cây làm đất biến mất",
+          "Cây làm tăng rác"
+        ],
+        "correct": 0,
+        "explanation": "Mưa, gió và mất lớp cây che phủ có thể làm mất đất mặt. Trồng cây, phủ cỏ và làm bờ kè giúp hạn chế xói mòn."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Hỗn hợp và dung dịch",
+    "theme": 1,
+    "sgk": "14–16",
+    "sgv": "34–36",
+    "goal": "Phân biệt hỗn hợp và dung dịch; giải thích cách tách muối khỏi nước muối.",
+    "summary": "Hỗn hợp gồm nhiều chất trộn với nhau. Dung dịch là hỗn hợp trong đó các chất hòa tan và phân bố đều. Khi nước trong dung dịch muối bay hơi, muối còn lại. Thí nghiệm dùng nhiệt cần giáo viên thực hiện hoặc giám sát.",
+    "practice": "Quan sát muối tan trong nước; không tự đun nóng dung dịch.",
+    "sections": [
+      {
+        "title": "Hỗn hợp và dung dịch",
+        "body": "Hỗn hợp gồm nhiều chất trộn với nhau. Dung dịch là hỗn hợp trong đó các chất hòa tan và phân bố đều.",
+        "page": "14–15"
+      },
+      {
+        "title": "Tách muối",
+        "body": "Khi nước trong dung dịch muối bay hơi, muối còn lại. Thí nghiệm dùng nhiệt cần giáo viên thực hiện hoặc giám sát.",
+        "page": "16"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Ví dụ nào là dung dịch?",
+        "choices": [
+          "Cát trong nước",
+          "Muối tan trong nước",
+          "Đậu trộn lạc"
+        ],
+        "correct": 1,
+        "explanation": "Hỗn hợp gồm nhiều chất trộn với nhau. Dung dịch là hỗn hợp trong đó các chất hòa tan và phân bố đều."
+      },
+      {
+        "question": "Người làm muối tận dụng hiện tượng nào?",
+        "choices": [
+          "Nước đông đặc",
+          "Nước bay hơi",
+          "Muối cháy"
+        ],
+        "correct": 1,
+        "explanation": "Khi nước trong dung dịch muối bay hơi, muối còn lại. Thí nghiệm dùng nhiệt cần giáo viên thực hiện hoặc giám sát."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Đặc điểm của chất ở trạng thái rắn, lỏng, khí. Sự biến đổi trạng thái của chất",
+    "theme": 1,
+    "sgk": "17–20",
+    "sgv": "37–41",
+    "goal": "Mô tả đặc điểm chất rắn, lỏng, khí và lấy ví dụ chuyển trạng thái.",
+    "summary": "Chất rắn thường có hình dạng và thể tích xác định. Chất lỏng có thể tích xác định nhưng nhận hình dạng vật chứa. Chất khí lan ra chiếm không gian vật chứa. Nhiệt độ thay đổi có thể làm chất chuyển trạng thái, như nến nóng chảy rồi đông lại hoặc nước bay hơi.",
+    "practice": "Quan sát viên đá tan trong cốc và ghi lại sự thay đổi.",
+    "sections": [
+      {
+        "title": "Ba trạng thái",
+        "body": "Chất rắn thường có hình dạng và thể tích xác định. Chất lỏng có thể tích xác định nhưng nhận hình dạng vật chứa. Chất khí lan ra chiếm không gian vật chứa.",
+        "page": "17–18"
+      },
+      {
+        "title": "Chuyển trạng thái",
+        "body": "Nhiệt độ thay đổi có thể làm chất chuyển trạng thái, như nến nóng chảy rồi đông lại hoặc nước bay hơi.",
+        "page": "19–20"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Chất nào nhận hình dạng bình chứa nhưng có thể tích xác định?",
+        "choices": [
+          "Chất lỏng",
+          "Chất khí",
+          "Viên đá"
+        ],
+        "correct": 0,
+        "explanation": "Chất rắn thường có hình dạng và thể tích xác định. Chất lỏng có thể tích xác định nhưng nhận hình dạng vật chứa. Chất khí lan ra chiếm không gian vật chứa."
+      },
+      {
+        "question": "Đá tan thành nước là hiện tượng gì?",
+        "choices": [
+          "Đông đặc",
+          "Nóng chảy",
+          "Cháy"
+        ],
+        "correct": 1,
+        "explanation": "Nhiệt độ thay đổi có thể làm chất chuyển trạng thái, như nến nóng chảy rồi đông lại hoặc nước bay hơi."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Sự biến đổi hoá học của chất",
+    "theme": 1,
+    "sgk": "21–24",
+    "sgv": "42–44",
+    "goal": "Nhận biết biến đổi hóa học qua các ví dụ gần gũi.",
+    "summary": "Biến đổi hóa học tạo ra chất mới. Thay đổi màu, mùi hoặc tính chất có thể là dấu hiệu cần xem xét. Sắt bị gỉ và đường chuyển thành ca-ra-men khi đun là các ví dụ biến đổi hóa học. Sơn bảo vệ bề mặt sắt giúp hạn chế gỉ.",
+    "practice": "Quan sát đồ sắt bị gỉ; đề xuất cách giữ đồ sắt khô ráo.",
+    "sections": [
+      {
+        "title": "Chất mới",
+        "body": "Biến đổi hóa học tạo ra chất mới. Thay đổi màu, mùi hoặc tính chất có thể là dấu hiệu cần xem xét.",
+        "page": "21–23"
+      },
+      {
+        "title": "Ví dụ đời sống",
+        "body": "Sắt bị gỉ và đường chuyển thành ca-ra-men khi đun là các ví dụ biến đổi hóa học. Sơn bảo vệ bề mặt sắt giúp hạn chế gỉ.",
+        "page": "23–24"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Hiện tượng nào tạo chất mới?",
+        "choices": [
+          "Nước đá tan",
+          "Giấy cháy",
+          "Nến nóng chảy"
+        ],
+        "correct": 1,
+        "explanation": "Biến đổi hóa học tạo ra chất mới. Thay đổi màu, mùi hoặc tính chất có thể là dấu hiệu cần xem xét."
+      },
+      {
+        "question": "Cách nào giúp hạn chế gỉ sắt?",
+        "choices": [
+          "Để ngoài mưa",
+          "Sơn bảo vệ",
+          "Ngâm nước lâu"
+        ],
+        "correct": 1,
+        "explanation": "Sắt bị gỉ và đường chuyển thành ca-ra-men khi đun là các ví dụ biến đổi hóa học. Sơn bảo vệ bề mặt sắt giúp hạn chế gỉ."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ôn tập chủ đề Chất",
+    "theme": 1,
+    "sgk": "25–26",
+    "sgv": "45–46",
+    "goal": "Hệ thống hóa kiến thức về đất, hỗn hợp và biến đổi của chất.",
+    "summary": "Đất cung cấp điều kiện sống cho cây. Bảo vệ đất bằng xử lí chất thải và giữ lớp thực vật che phủ. Phân biệt hòa tan, chuyển trạng thái và biến đổi tạo chất mới qua các ví dụ như pha nước chấm, làm tan sô-cô-la và nấu đường thành nước màu.",
+    "practice": "Vẽ sơ đồ ba nhánh: đất; hỗn hợp và dung dịch; biến đổi của chất.",
+    "sections": [
+      {
+        "title": "Ôn tập đất",
+        "body": "Đất cung cấp điều kiện sống cho cây. Bảo vệ đất bằng xử lí chất thải và giữ lớp thực vật che phủ.",
+        "page": "25–26"
+      },
+      {
+        "title": "Ôn tập biến đổi",
+        "body": "Phân biệt hòa tan, chuyển trạng thái và biến đổi tạo chất mới qua các ví dụ như pha nước chấm, làm tan sô-cô-la và nấu đường thành nước màu.",
+        "page": "25–26"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Ruộng bậc thang giúp hạn chế hiện tượng nào?",
+        "choices": [
+          "Xói mòn đất",
+          "Nước đóng băng",
+          "Sắt gỉ"
+        ],
+        "correct": 0,
+        "explanation": "Đất cung cấp điều kiện sống cho cây. Bảo vệ đất bằng xử lí chất thải và giữ lớp thực vật che phủ."
+      },
+      {
+        "question": "Sô-cô-la nóng chảy thuộc loại biến đổi nào?",
+        "choices": [
+          "Biến đổi trạng thái",
+          "Biến đổi hóa học",
+          "Xói mòn"
+        ],
+        "correct": 0,
+        "explanation": "Phân biệt hòa tan, chuyển trạng thái và biến đổi tạo chất mới qua các ví dụ như pha nước chấm, làm tan sô-cô-la và nấu đường thành nước màu."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Vai trò của năng lượng",
+    "theme": 2,
+    "sgk": "27–29",
+    "sgv": "47–49",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 8,
+    "title": "Sử dụng năng lượng điện",
+    "theme": 2,
+    "sgk": "30–33",
+    "sgv": "50–55",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 9,
+    "title": "Mạch điện đơn giản. Vật dẫn điện và vật cách điện",
+    "theme": 2,
+    "sgk": "34–37",
+    "sgv": "56–59",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 10,
+    "title": "Năng lượng chất đốt",
+    "theme": 2,
+    "sgk": "38–41",
+    "sgv": "60–64",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 11,
+    "title": "Sử dụng năng lượng mặt trời, năng lượng gió, năng lượng nước chảy",
+    "theme": 2,
+    "sgk": "42–45",
+    "sgv": "65–68",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 12,
+    "title": "Ôn tập chủ đề Năng lượng",
+    "theme": 2,
+    "sgk": "46–47",
+    "sgv": "69–70",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 13,
+    "title": "Sinh sản của thực vật có hoa",
+    "theme": 3,
+    "sgk": "48–51",
+    "sgv": "71–75",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 14,
+    "title": "Sự phát triển của cây con",
+    "theme": 3,
+    "sgk": "52–56",
+    "sgv": "76–81",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 15,
+    "title": "Sinh sản của động vật",
+    "theme": 3,
+    "sgk": "57–59",
+    "sgv": "82–85",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 16,
+    "title": "Vòng đời và sự phát triển của động vật",
+    "theme": 3,
+    "sgk": "60–63",
+    "sgv": "86–89",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 17,
+    "title": "Ôn tập chủ đề Thực vật và động vật",
+    "theme": 3,
+    "sgk": "64–65",
+    "sgv": "90–94",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 18,
+    "title": "Vi khuẩn xung quanh chúng ta",
+    "theme": 4,
+    "sgk": "66–68",
+    "sgv": "95–99",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 19,
+    "title": "Vi khuẩn có ích trong chế biến thực phẩm",
+    "theme": 4,
+    "sgk": "69–71",
+    "sgv": "100–105",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 20,
+    "title": "Vi khuẩn gây bệnh ở người và cách phòng tránh",
+    "theme": 4,
+    "sgk": "72–74",
+    "sgv": "106–112",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 21,
+    "title": "Ôn tập chủ đề Vi khuẩn",
+    "theme": 4,
+    "sgk": "75–76",
+    "sgv": "113–115",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 22,
+    "title": "Sự hình thành cơ thể người",
+    "theme": 5,
+    "sgk": "77–80",
+    "sgv": "116–120",
+    "goal": "Hiểu ý nghĩa sinh sản và mô tả sự hình thành cơ thể người bằng sơ đồ.",
+    "summary": "Sinh sản giúp duy trì các thế hệ.",
+    "practice": "Vẽ sơ đồ từ trứng và tinh trùng đến em bé.",
+    "sections": [
+      {
+        "title": "Ý nghĩa sinh sản",
+        "body": "Sinh sản tạo ra thế hệ tiếp nối trong gia đình và xã hội.",
+        "page": "78"
+      },
+      {
+        "title": "Sự hình thành cơ thể",
+        "body": "Trứng kết hợp với tinh trùng tạo hợp tử; hợp tử phát triển thành phôi trong tử cung, rồi thành thai nhi. Khoảng chín tháng sau thụ tinh, em bé được sinh ra.",
+        "page": "78–80"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Sinh sản có ý nghĩa gì?",
+        "choices": [
+          "Tạo thế hệ tiếp nối",
+          "Làm cơ thể ngừng phát triển",
+          "Thay thế việc học"
+        ],
+        "correct": 0,
+        "explanation": "Sinh sản tạo ra thế hệ tiếp nối trong gia đình và xã hội."
+      },
+      {
+        "question": "Hợp tử hình thành từ đâu?",
+        "choices": [
+          "Thức ăn",
+          "Trứng và tinh trùng",
+          "Hai tế bào da"
+        ],
+        "correct": 1,
+        "explanation": "Trứng kết hợp với tinh trùng tạo hợp tử; hợp tử phát triển thành phôi trong tử cung, rồi thành thai nhi. Khoảng chín tháng sau thụ tinh, em bé được sinh ra."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Các giai đoạn phát triển chính của con người",
+    "theme": 5,
+    "sgk": "81–84",
+    "sgv": "121–125",
+    "goal": "Phân biệt các giai đoạn phát triển chính của con người.",
+    "summary": "Con người trải qua tuổi ấu thơ, vị thành niên, trưởng thành và tuổi già.",
+    "practice": "Lập sơ đồ bốn giai đoạn phát triển và nêu một việc chăm sóc phù hợp.",
+    "sections": [
+      {
+        "title": "Các giai đoạn",
+        "body": "Theo cách phân chia trong bài, tuổi ấu thơ từ khi sinh đến 9 tuổi, vị thành niên từ 10 đến 19 tuổi, trưởng thành từ 20 đến 60 tuổi, tuổi già trên 60 tuổi.",
+        "page": "81–84"
+      },
+      {
+        "title": "Tuổi dậy thì",
+        "body": "Cơ thể phát triển nhanh, cơ quan sinh dục phát triển, có thể xuất hiện mụn và thay đổi cảm xúc. Mỗi người có nhịp phát triển riêng.",
+        "page": "82–83"
+      },
+      {
+        "title": "Quan tâm các thế hệ",
+        "body": "Người trưởng thành đóng góp cho gia đình và xã hội; người cao tuổi vẫn có thể tham gia hoạt động phù hợp sức khỏe.",
+        "page": "84"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Giai đoạn 10 đến 19 tuổi gọi là gì?",
+        "choices": [
+          "Tuổi vị thành niên",
+          "Tuổi già",
+          "Tuổi trưởng thành"
+        ],
+        "correct": 0,
+        "explanation": "Theo cách phân chia trong bài, tuổi ấu thơ từ khi sinh đến 9 tuổi, vị thành niên từ 10 đến 19 tuổi, trưởng thành từ 20 đến 60 tuổi, tuổi già trên 60 tuổi."
+      },
+      {
+        "question": "Thay đổi nào thường gặp ở tuổi dậy thì?",
+        "choices": [
+          "Mất khả năng học tập",
+          "Chiều cao tăng nhanh",
+          "Không còn phát triển"
+        ],
+        "correct": 1,
+        "explanation": "Cơ thể phát triển nhanh, cơ quan sinh dục phát triển, có thể xuất hiện mụn và thay đổi cảm xúc. Mỗi người có nhịp phát triển riêng."
+      },
+      {
+        "question": "Em nên làm gì với người cao tuổi?",
+        "choices": [
+          "Chế giễu",
+          "Xa lánh",
+          "Quan tâm và giúp đỡ phù hợp"
+        ],
+        "correct": 2,
+        "explanation": "Người trưởng thành đóng góp cho gia đình và xã hội; người cao tuổi vẫn có thể tham gia hoạt động phù hợp sức khỏe."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Nam và nữ",
+    "theme": 5,
+    "sgk": "85–87",
+    "sgv": "126–130",
+    "goal": "Phân biệt đặc điểm sinh học và xã hội; tôn trọng bạn cùng giới và khác giới.",
+    "summary": "Sở thích và nghề nghiệp không phải là đặc điểm sinh học cố định.",
+    "practice": "Đóng vai cách hỗ trợ bạn bị trêu chọc.",
+    "sections": [
+      {
+        "title": "Đặc điểm sinh học và xã hội",
+        "body": "Đặc điểm sinh học liên quan đến cơ thể; sở thích, cách ăn mặc và nghề nghiệp chịu ảnh hưởng của môi trường sống, văn hóa và giáo dục.",
+        "page": "85–87"
+      },
+      {
+        "title": "Tôn trọng bạn bè",
+        "body": "Không trêu chọc ngoại hình, sở thích hoặc những thay đổi tuổi dậy thì. Chia sẻ công việc và hỗ trợ bạn không phân biệt giới.",
+        "page": "86–87"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Sở thích chơi thể thao thuộc nhóm nào?",
+        "choices": [
+          "Đặc điểm xã hội",
+          "Cơ quan sinh dục",
+          "Đặc điểm của tế bào"
+        ],
+        "correct": 0,
+        "explanation": "Đặc điểm sinh học liên quan đến cơ thể; sở thích, cách ăn mặc và nghề nghiệp chịu ảnh hưởng của môi trường sống, văn hóa và giáo dục."
+      },
+      {
+        "question": "Khi bạn bị trêu vì ngoại hình, em nên làm gì?",
+        "choices": [
+          "Lan truyền lời trêu",
+          "Động viên và không tham gia trêu chọc",
+          "Cười theo"
+        ],
+        "correct": 1,
+        "explanation": "Không trêu chọc ngoại hình, sở thích hoặc những thay đổi tuổi dậy thì. Chia sẻ công việc và hỗ trợ bạn không phân biệt giới."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Chăm sóc sức khoẻ tuổi dậy thì",
+    "theme": 5,
+    "sgk": "88–92",
+    "sgv": "131–135",
+    "goal": "Thực hiện chăm sóc sức khoẻ thể chất, tinh thần và vệ sinh cơ thể tuổi dậy thì.",
+    "summary": "Ăn đủ chất, ngủ đủ, vận động, nghỉ ngơi hợp lí và giữ vệ sinh cơ thể.",
+    "practice": "Lập bảng theo dõi thói quen vệ sinh và chăm sóc sức khoẻ trong một tuần; tự nhận xét điều cần cải thiện.",
+    "sections": [
+      {
+        "title": "Chăm sóc thể chất và tinh thần",
+        "body": "Ăn đủ chất, uống đủ nước, ngủ và nghỉ ngơi hợp lí; vận động thường xuyên, chia sẻ khi lo lắng.",
+        "page": "88–89"
+      },
+      {
+        "title": "Vì sao cần vệ sinh cơ thể?",
+        "body": "Ở tuổi dậy thì, mồ hôi và chất nhờn có thể tăng. Vệ sinh thường xuyên giúp giảm mùi cơ thể và nguy cơ viêm nhiễm.",
+        "page": "90"
+      },
+      {
+        "title": "Vệ sinh đúng cách",
+        "body": "Tắm bằng nước sạch, thay quần áo lót hằng ngày, giữ cơ quan sinh dục ngoài sạch và khô; khi có kinh nguyệt cần thay băng vệ sinh thường xuyên.",
+        "page": "90–92"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Việc nào giúp chăm sóc sức khoẻ tuổi dậy thì?",
+        "choices": [
+          "Ăn đủ chất và vận động",
+          "Thức khuya thường xuyên",
+          "Bỏ bữa"
+        ],
+        "correct": 0,
+        "explanation": "Ăn đủ chất, vận động và nghỉ ngơi hợp lí hỗ trợ phát triển."
+      },
+      {
+        "question": "Sau khi vận động, em nên làm gì?",
+        "choices": [
+          "Mặc nguyên đồ ướt",
+          "Vệ sinh và thay đồ sạch",
+          "Không cần vệ sinh"
+        ],
+        "correct": 1,
+        "explanation": "Giữ cơ thể sạch và khô giúp bảo vệ sức khoẻ."
+      },
+      {
+        "question": "Khi lo lắng về thay đổi cơ thể, em nên làm gì?",
+        "choices": [
+          "Giấu mọi lo lắng",
+          "Trêu chọc bạn",
+          "Chia sẻ với người lớn tin cậy"
+        ],
+        "correct": 2,
+        "explanation": "Chia sẻ giúp em được hỗ trợ."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Phòng tránh bị xâm hại",
+    "theme": 5,
+    "sgk": "93–97",
+    "sgv": "136–144",
+    "goal": "Nhận biết quyền được an toàn, nguy cơ xâm hại, cách ứng phó và người đáng tin cậy.",
+    "summary": "Mỗi người có quyền được bảo vệ thân thể và được giúp đỡ khi gặp nguy cơ.",
+    "practice": "Với tình huống giả định, thực hành từ chối, rời nơi không an toàn và yêu cầu người đáng tin cậy giúp đỡ. Không cần kể trải nghiệm riêng tư.",
+    "sections": [
+      {
+        "title": "Quyền được an toàn",
+        "body": "Mọi trẻ em có quyền được bảo vệ thân thể và phản đối hành vi xâm hại. Cảm giác bất an là tín hiệu cần chú ý.",
+        "page": "93–94"
+      },
+      {
+        "title": "Nhận diện nguy cơ",
+        "body": "Nguy cơ có thể đến từ người lạ hoặc người quen. Không đi theo người dụ dỗ; tìm nơi an toàn có người giúp đỡ.",
+        "page": "94–95"
+      },
+      {
+        "title": "Người đáng tin cậy",
+        "body": "Không giữ bí mật khiến em sợ hãi hoặc khó chịu. Chia sẻ với người lớn đáng tin cậy và tìm người khác nếu chưa được giúp.",
+        "page": "95–96"
+      },
+      {
+        "title": "Yêu cầu giúp đỡ",
+        "body": "Rời tình huống không an toàn nếu có thể, nói rõ rằng em cần giúp đỡ và tìm người lớn đáng tin cậy.",
+        "page": "96–97"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Ai có quyền được bảo vệ thân thể?",
+        "choices": [
+          "Mọi trẻ em",
+          "Chỉ người lớn",
+          "Chỉ trẻ nhỏ"
+        ],
+        "correct": 0,
+        "explanation": "Mọi trẻ em đều có quyền được an toàn."
+      },
+      {
+        "question": "Một người quen rủ em đến nơi vắng khiến em bất an. Em nên làm gì?",
+        "choices": [
+          "Đi theo",
+          "Từ chối và tìm người đáng tin cậy",
+          "Giữ bí mật"
+        ],
+        "correct": 1,
+        "explanation": "Nguy cơ có thể đến từ cả người quen."
+      },
+      {
+        "question": "Nếu người đầu tiên chưa giúp em thì sao?",
+        "choices": [
+          "Im lặng",
+          "Tự trách mình",
+          "Tìm người lớn đáng tin cậy khác"
+        ],
+        "correct": 2,
+        "explanation": "Em có quyền tiếp tục tìm sự giúp đỡ."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Ôn tập chủ đề Con người và sức khoẻ",
+    "theme": 5,
+    "sgk": "98–99",
+    "sgv": "145–146",
+    "goal": "Hệ thống hoá kiến thức và vận dụng vào tình huống thực tế.",
+    "summary": "Ôn lại sự hình thành cơ thể, các giai đoạn phát triển, nam và nữ, chăm sóc sức khoẻ và phòng tránh xâm hại.",
+    "practice": "Vẽ sơ đồ tư duy năm nội dung và tập nói lời từ chối trong tình huống giả định.",
+    "sections": [
+      {
+        "title": "Hệ thống kiến thức",
+        "body": "Ôn lại sự hình thành cơ thể, các giai đoạn phát triển, đặc điểm sinh học và xã hội, chăm sóc tuổi dậy thì và phòng tránh xâm hại.",
+        "page": "98"
+      },
+      {
+        "title": "Vận dụng an toàn",
+        "body": "Nếu bị trêu chọc, hãy tôn trọng bản thân và tìm sự hỗ trợ. Nếu có người dụ đi theo khiến em bất an, hãy từ chối, tìm nơi an toàn và báo người lớn đáng tin cậy.",
+        "page": "99"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Nội dung nào thuộc chủ đề này?",
+        "choices": [
+          "Chăm sóc sức khỏe tuổi dậy thì",
+          "Xói mòn đất",
+          "Năng lượng điện"
+        ],
+        "correct": 0,
+        "explanation": "Ôn lại sự hình thành cơ thể, các giai đoạn phát triển, đặc điểm sinh học và xã hội, chăm sóc tuổi dậy thì và phòng tránh xâm hại."
+      },
+      {
+        "question": "Người lạ rủ em đi theo, em nên làm gì?",
+        "choices": [
+          "Giữ bí mật",
+          "Từ chối và tìm người lớn đáng tin cậy",
+          "Đi theo ngay"
+        ],
+        "correct": 1,
+        "explanation": "Nếu bị trêu chọc, hãy tôn trọng bản thân và tìm sự hỗ trợ. Nếu có người dụ đi theo khiến em bất an, hãy từ chối, tìm nơi an toàn và báo người lớn đáng tin cậy."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Chức năng của môi trường đối với sinh vật",
+    "theme": 6,
+    "sgk": "100–103",
+    "sgv": "147–152",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 29,
+    "title": "Tác động của con người và một số biện pháp bảo vệ môi trường",
+    "theme": 6,
+    "sgk": "104–107",
+    "sgv": "153–159",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  },
+  {
+    "id": 30,
+    "title": "Ôn tập chủ đề Sinh vật và môi trường",
+    "theme": 6,
+    "sgk": "108–109",
+    "sgv": "160–162",
+    "goal": "",
+    "summary": "",
+    "practice": "",
+    "sections": [],
+    "quiz": []
+  }
+]

@@ -1,0 +1,59 @@
+.school05,
+.school05 strong,
+.links05 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.school05 {
+  justify-content: space-between;
+  margin-bottom: 16px;
+  font-weight: 800;
+}
+.school05 strong {
+  color: var(--blue);
+  font-size: 1.25rem;
+}
+.school05 img {
+  width: 34px;
+}
+.links05 a {
+  background: var(--paper);
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  flex: auto;
+}
+.hero {
+  box-shadow: 0 12px 32px #285b9910;
+}
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    radial-gradient(circle at 94% 15%, #fff 0 4px, transparent 5px),
+    radial-gradient(circle at 68% 14%, #fff9 0 6px, transparent 7px);
+}
+.cards a,
+.tile {
+  box-shadow: 0 5px 0 var(--line);
+}
+.cards a:focus-visible,
+.cards a:hover,
+.tile:hover {
+  outline: 3px solid var(--blue);
+}
+main [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+@media (max-width: 600px) {
+  .school05 { gap: 4px; font-size: 0.86rem; }
+  .school05 strong { font-size: 1rem; }
+  .prompts button { min-height: 44px; }
+}
+.links05 a { flex: 1 1 160px; }
