@@ -1,3 +1,4 @@
+import { Trophy } from "lucide-react";
 import {ShareQR} from "./ShareQR";import { VisitorCounter } from "./VisitorCounter";
 import { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
@@ -47,6 +48,7 @@ import { Play } from "./Play";
 import { read, save, score } from "./engines/privacy";
 import "./style.css";
 import "./phase05.css";
+import "./color.css";
 const labels = [
   "Trang chủ",
   "Trợ lý AI",
@@ -107,10 +109,16 @@ function Home({ send }: { send: (q: string) => void }) {
         Trường Tiểu học Quang Trung
       </div>
       <div className="hero">
+<svg aria-hidden="true" className="skyArt" viewBox="0 0 440 340" preserveAspectRatio="xMaxYMid slice">
+<g fill="none" strokeWidth="14">{["#ff6684","#ff9b41","#ffe456","#66e5af","#8793ff"].map((c,i)=><circle key={c} cx="457" cy="292" r={225-i*14} stroke={c}/>)}</g>
+<g fill="#fff" opacity=".92"><path d="M64 340a44 44 0 0 1 62-40a64 64 0 0 1 106-14a38 38 0 0 1 66-13a61 61 0 0 1 96-42a46 46 0 0 1 56-17v126Z"/><path d="M52 75a19 19 0 0 1 20-19a28 28 0 0 1 54 2a18 18 0 0 1 19 17Z"/></g>
+<g stroke="white" strokeWidth="3" strokeLinejoin="round" fill="#ffcf25"><path d="m304 18 8 13 15 2-10 12 3 15-15-7-14 7 2-15-11-11 15-3Z"/><path d="m129 120 7 15 15 6-15 6-7 15-6-15-15-6 15-6Z"/></g>
+<path d="M150 44l12 12m214 121 10-13" stroke="#ff6092" strokeWidth="9" strokeLinecap="round"/>
+</svg>
         <img src="/buddy.svg" alt="Robot Bảo vẫy tay" />
         <div className="intro">
           <span className="badge">
-            <Sparkles size={16} /> TRỢ LÝ HỌC TẬP AI
+            <Sparkles size={16} /> HỌC CÙNG BẢO
           </span>
           <h1>
             Chào em, mình là <em>Bảo!</em>
@@ -138,7 +146,7 @@ function Home({ send }: { send: (q: string) => void }) {
             <p>
               {
                 [
-                  "6 chủ đề · 30 bài theo SGK",
+                  "6 chủ đề thú vị",
                   "Lớn lên thật tự tin",
                   "An toàn mỗi ngày",
                 ][i]
@@ -146,7 +154,7 @@ function Home({ send }: { send: (q: string) => void }) {
             </p>
             <b>
               {i === 0
-                ? "30 bài SGK"
+                ? "30 bài học"
                 : `${books.filter((b) => b.topic === i).length} câu hỏi bổ trợ`}{" "}
               <ArrowRight size={17} />
             </b>
@@ -333,7 +341,7 @@ function App() {
           );
         })}
       </aside>
-      <div className="shell" inert={open}>
+      <div className="shell" data-page={n} inert={open}>
         <header>
           <button
             ref={trigger}
@@ -376,6 +384,7 @@ function App() {
           </Link>
         </header>
         <main key={path}>
+          <div className="skContest"><Trophy aria-hidden="true" size={17}/><span>CUỘC THI SÁNG TẠO THANH THIẾU NIÊN NHI ĐỒNG THÀNH PHỐ QUẢNG NINH LẦN THỨ XI, NĂM 2026 - 2027</span></div>
           {n > 0 && <h1>{labels[n]}</h1>}
           <Suspense fallback={<p>Đang tải học liệu…</p>}>
             {n === 0 && <Home send={send} />}
@@ -523,7 +532,7 @@ function App() {
             {error && <p role="alert">Không thể cập nhật bộ nhớ trên máy.</p>}
           </Suspense>
           <VisitorCounter path={path} />
-          <footer>
+          <footer className="skFoot"><div className="skMotto"><strong>SAFE KIDS AI · Hiểu cơ thể mình, tự tin lớn lên</strong><span>Cùng Bảo học cách chăm sóc bản thân, tôn trọng ranh giới và tìm người lớn tin cậy khi cần giúp đỡ.</span></div>
             SAFE KIDS AI V3 · Trường Tiểu học Quang Trung · Cô giáo Trần Thị
             Nhung
             <br />
@@ -541,4 +550,6 @@ createRoot(document.getElementById("root")!).render(
     <App />
   </BrowserRouter>,
 );
+
+
 

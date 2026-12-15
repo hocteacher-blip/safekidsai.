@@ -19,3 +19,12 @@ header .skShare{width:auto;padding:0 10px;gap:4px;color:#075886;background:#dff4
 #skPrint strong{font-size:20px;letter-spacing:1px}
 #skPrint img{display:block;width:min(100%,250px,35vh);margin:auto;image-rendering:pixelated}
 @media print{body:has(.skQR) #root,.skQR .qrBody>:not(#skPrint){display:none!important}.skQR[open]{position:static!important;display:block!important;width:100%;max-height:none;overflow:visible;box-shadow:none;background:white}.skQR::backdrop{background:transparent}#skPrint{width:100mm;margin:0 auto;break-inside:avoid}#skPrint img{width:72mm}}
+
+.skContest{display:flex;align-items:center;width:fit-content;max-width:100%;gap:9px;padding:8px 16px;border:1px solid #ffbc22;border-radius:28px;background:#fff3c7;color:#873909;font-size:.77rem;font-weight:800;line-height:1.35;margin:0 0 16px;text-wrap:balance}
+.skContest svg{color:#bd5707}
+@media(max-width:540px){.skContest{padding:8px 12px;border-radius:19px;font-size:.69rem;margin-bottom:12px;gap:7px}}
+footer.skFoot{text-align:center;border:0;padding-top:0;text-wrap:balance;line-height:1.55}
+.skMotto{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,#d4f6ee,#fff5cc);color:#15536b;padding:22px 18px 26px;margin-bottom:16px;border-radius:20px}
+.skMotto:before{content:"";position:absolute;z-index:-1;inset:68% -12% -50%;background:#9ee4d675;border-radius:50% 60% 0 0;transform:rotate(-2deg)}
+.skMotto strong{display:block;font-size:1.1rem;font-weight:800;line-height:1.35;color:#07546a;margin-bottom:6px}
+.skMotto span{display:block;font-size:.92rem}
