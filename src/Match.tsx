@@ -1,3 +1,4 @@
+import {Award} from "./Honor";
 import { useState } from "react";
 import { round } from "./engines/quiz";
 function shuffle() {
@@ -60,7 +61,7 @@ export function Match() {
         </div>
       </div>
       <p role="status">{message}</p>
-      {solved.length === 3 && (
+      {solved.length===3&&<Award correct={3} total={3}/>}{solved.length === 3 && (
         <button
           onClick={() => {
             deal(round(1).slice(0, 3));

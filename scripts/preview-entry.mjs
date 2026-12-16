@@ -1,7 +1,7 @@
 import preview from "./api/preview.js";
 export default async function handler(req,res){
   const path=new URL(req.url,"http://localhost").searchParams.get("path") ?? req.query?.path ?? "";
-  if(req.method==="POST" && req.body===undefined && /^api\/analytics\/(visit|heartbeat)$/.test(path)){
+  if(req.method==="POST" && req.body===undefined && (path==="api/honor"|| /^api\/analytics\/(visit|heartbeat)$/.test(path))){
     let body="";
     for await(const chunk of req){
       body+=chunk;

@@ -24,7 +24,7 @@ assert.deepEqual(
   "Preview must not expose static files",
 );
 {
-  copyFileSync("api/preview.js", fn + "/api/preview.js");
+  copyFileSync("honor.js",fn+"/honor.js");copyFileSync("api/preview.js", fn + "/api/preview.js");
   copyFileSync("analytics-server.js", fn + "/analytics-server.js");
   cpSync("dist", fn + "/private-web", { recursive: true });
   copyFileSync("scripts/preview-entry.mjs", fn + "/index.mjs");
@@ -38,7 +38,6 @@ writeFileSync(
     launcherType: "Nodejs",
   }),
 );
-
 writeFileSync(
   root + "/config.json",
   JSON.stringify({

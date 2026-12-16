@@ -1,3 +1,4 @@
+import {Award} from "./Honor";
 import { useState } from "react";
 import { all, units, cases, bank, plans, mix, exam, type Item } from "./bank";
 import { norm } from "./engines/safety";
@@ -44,7 +45,6 @@ function save(a: ReturnType<typeof initial>) {
     window.alert("Không lưu được kết quả trên máy này.");
   }
 }
-
 export function Complete({ id }: { id: number }) {
   const [ok, set] = useState(read().done.includes(id));
   return (
@@ -156,7 +156,7 @@ export function Run({ items }: { items: Item[] }) {
             <h3>
               Kết quả {score}/{items.length}
             </h3>
-            {["Nhận biết", "Thông hiểu", "Vận dụng"].map((l) => {
+            <Award correct={score} total={items.length}/>{["Nhận biết", "Thông hiểu", "Vận dụng"].map((l) => {
               const n = items.filter((x) => x.level === l).length;
               return n ? (
                 <p key={l}>

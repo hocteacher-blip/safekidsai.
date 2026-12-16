@@ -1,3 +1,4 @@
+import {Honor} from "./Honor";
 import { Trophy } from "lucide-react";
 import {ShareQR} from "./ShareQR";import { VisitorCounter } from "./VisitorCounter";
 import { useState, useEffect, useRef } from "react";
@@ -180,8 +181,7 @@ function Home({ send }: { send: (q: string) => void }) {
           );
         })}
       </div>
-      <h2 className="heading">
-        <Users /> Đồng hành cùng em
+      <Honor/><h2 className="heading"><Users /> Đồng hành cùng em
       </h2>
       <div className="links05">
         {[1, 9, 10].map((i) => {
@@ -505,7 +505,7 @@ function App() {
                   Website không ghi âm.
                 </p>
                 <p>
-                  Trình duyệt lưu mã bài hoàn thành và điểm, số lượt luyện và mã
+                  Nếu em chọn gửi điểm, tên, lớp và điểm sẽ hiển thị công khai. Em có thể gỡ tên ở bảng vinh danh trên máy đã gửi. Trình duyệt lưu mã bài hoàn thành và điểm, số lượt luyện và mã
                   câu sai trên thiết bị. Người dùng chung máy có thể xem. Bộ nhớ
                   ngoại tuyến chỉ giữ tệp ứng dụng. Nhà cung cấp web có thể xử
                   lý IP và đường dẫn tải trang.
@@ -515,9 +515,9 @@ function App() {
             {(n === 11 || n === 13) && (
               <button
                 onClick={() => {
-                  if (confirm("Xóa tiến độ và điểm trên máy?")) {
+                  if (confirm("Xóa tiến độ và điểm trên máy? Nếu đã gửi điểm, hãy gỡ tên ở bảng vinh danh trước. Xóa trên máy sẽ mất quyền gỡ tên.")) {
                     try {
-                      localStorage.removeItem("qt-study3");
+                      localStorage.removeItem("qt-study3");localStorage.removeItem("sk-honor-v1");
                       update([], -1);
                       refreshStudy((v) => v + 1);
                     } catch {
@@ -531,10 +531,9 @@ function App() {
             )}
             {error && <p role="alert">Không thể cập nhật bộ nhớ trên máy.</p>}
           </Suspense>
-          <VisitorCounter path={path} />
+          {n===11&&<Honor/>}<VisitorCounter path={path} />
           <footer className="skFoot"><div className="skMotto"><strong>SAFE KIDS AI · Hiểu cơ thể mình, tự tin lớn lên</strong><span>Cùng Bảo học cách chăm sóc bản thân, tôn trọng ranh giới và tìm người lớn tin cậy khi cần giúp đỡ.</span></div>
-            SAFE KIDS AI V3 · Trường Tiểu học Quang Trung · Cô giáo Trần Thị
-            Nhung
+            SAFE KIDS AI V3 · Trường Tiểu học Quang Trung · Nhóm tác giả các bạn học sinh lớp 5A5 cơ sở 2
             <br />
             Bảo không thay thế người lớn, giáo viên, bác
             sĩ hoặc chuyên gia bảo vệ trẻ em.{" "}

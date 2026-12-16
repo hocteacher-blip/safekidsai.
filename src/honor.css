@@ -1,0 +1,14 @@
+#vinh-danh,.award{scroll-margin-top:90px;border-radius:22px;padding:clamp(13px,2vw,24px);margin:25px 0;background:var(--paper);border:2px solid #ffc035;box-shadow:0 5px #ffb92e;overflow-wrap:anywhere}
+.award{border-color:#55bfff;box-shadow:0 4px #61bdff;background:var(--soft)}
+.awardFields,.periods,.honorTitle,.honorRow,.honorRow span:last-child{display:flex;align-items:center;gap:10px}
+.awardFields{flex-wrap:wrap}.awardFields label{flex:1 1 190px;font-weight:800}
+.award input{color:var(--ink)}
+.honorTitle svg{color:#db7400;flex-shrink:0}.honorTitle h2{font-size:1.35rem;line-height:1.2;margin:0}.honorTitle button{margin:0 0 0 auto}
+.periods{gap:5px;margin:12px 0}.periods button{margin:0;flex:1;padding:6px 3px;font-size:.93rem;border:1px solid var(--line);color:var(--ink);background:var(--soft)}
+.periods button[aria-pressed=true]{color:white;background:#5534c9}
+.honorRow{padding:12px 8px;border-radius:13px;margin:7px 0;background:var(--soft);font-weight:800;gap:7px;flex-wrap:wrap}
+.honorRow strong{min-width:30px;font-size:1.15rem}.honorRow b{flex:1;min-width:66px}.honorRow span:last-child{background:#ffedaf;color:#693c00;border-radius:15px;padding:3px 8px;gap:3px}.honorRow svg{fill:#ffb600;color:#be6300}
+.emptyHonor{padding:16px;border-radius:14px;background:var(--tint);text-align:center}
+#vinh-danh summary{font-size:.94rem;cursor:pointer}#vinh-danh details{padding:12px;margin-bottom:0}
+.award progress{width:100%;margin-top:12px}
+@media(max-width:480px){.honorRow{font-size:.85rem}.periods button{font-size:.8rem}.honorTitle h2{font-size:1.13rem}}

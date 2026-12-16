@@ -1,3 +1,4 @@
+import {Award} from "./Honor";
 import { Match } from "./Match";
 import { useState } from "react";
 import { round, modes } from "./engines/quiz";
@@ -47,7 +48,7 @@ export function Play({
           {card ? (
             <>
               <h3>
-                {mode === 4 ? "🚩 Chặng" : "Câu"} {at + 1}/5 · {points} sao
+                {mode === 4 ? "🚩 Chặng" : "Câu"} {at + 1}/5 · {points*10} điểm
               </h3>
               {mode === 4 && (
                 <div aria-label="Bản đồ hành trình">
@@ -116,8 +117,8 @@ export function Play({
             </>
           ) : (
             <>
-              <h2>Hoàn thành · {points}/5 sao</h2>
-              <button onClick={() => reset(mode)}>Làm lại</button>
+              <h2>Hoàn thành · {points}/5 câu đúng</h2>
+              <Award correct={points} total={5}/><button onClick={() => reset(mode)}>Làm lại</button>
               {missed.length > 0 && (
                 <div className="corrections">
                   <h3>Cùng xem lại {missed.length} câu</h3>

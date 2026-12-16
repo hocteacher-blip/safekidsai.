@@ -1,8 +1,8 @@
+import {honor} from "../honor.js";
 import { analytics } from "../analytics-server.js";
 import { readFile } from "node:fs/promises";
 import {fileURLToPath} from "node:url";
 import { join, extname } from "node:path";
-
 const types = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
@@ -15,7 +15,7 @@ const types = {
 };
 export default async function preview(req, res) {
   res.setHeader("Cache-Control", "private, no-store");
-  const analyticsRoute = /^api\/analytics\/(visit|heartbeat|stats)$/.exec(String(req.query.path ?? ""));
+  if(req.query.path==="api/honor")return honor(req,res);const analyticsRoute = /^api\/analytics\/(visit|heartbeat|stats)$/.exec(String(req.query.path ?? ""));
   if (analyticsRoute) return analytics(req, res, analyticsRoute[1]);
   if (!["GET", "HEAD"].includes(req.method)) {
     res.statusCode = 405;
