@@ -1,3 +1,4 @@
+import { localMatch } from "./localMatch";
 import { norm } from "./safety";
 import { books } from "./knowledge";
 import { lookup } from "./courseSearch";
@@ -132,7 +133,7 @@ const terms = cards
 const quizOptions = (lesson: number) =>
   app[lesson - 1].slice(2).sort(() => Math.random() - 0.5);
 export function converse(q: string, base: Base, previous?: Topic): Reply {
-  const s = clean(q).replace(/\bbao bao\b/g,"bao");
+  const s = clean(q).replace(/\bbao bao\b/g, "bao");
   const plain = (message: string, ideas: string[] = []): Reply => ({
     ...base,
     level: 1,
@@ -172,6 +173,20 @@ export function converse(q: string, base: Base, previous?: Topic): Reply {
     /^(cam on|cam on ban|cam on bao|tam biet|bye|thank you)( nhe| a)?$/.test(s)
   )
     return plain("Bảo Bảo rất vui được học cùng em. Hẹn gặp lại em nhé!");
+  if (
+    /^(do em|do vui|cau do|do vui khoa hoc|cau hoi tiep theo|do cau khac|cho em cau do)$/.test(
+      s,
+    ) &&
+    (!previous || /tiep theo|khac/.test(s))
+  ) {
+    const lesson = previous ? (previous.lesson % lessons.length) + 1 : 1;
+    return {
+      ...plain(app[lesson - 1][1], ["Đáp án"]),
+      lesson,
+      topic: { lesson, faq: -1, quiz: true },
+      choices: quizOptions(lesson),
+    };
+  }
   const follow =
     /^(?:bao |em )?(?:cho (?:em |minh )?)?(vi du|lay vi du|mot vi du|vi du khac|vi du di|noi ro hon|noi them|giai thich them|giai thich lai|em chua hieu|chua hieu|tai sao|vi sao|tai sao vay|de hieu hon|tom tat|do em|do vui|thu suc|cau do|luyen tap|cho em cau do|dap an|cau hoi tiep theo|van dung)(?: nhe| di| a)?$/.test(
       s,
@@ -182,7 +197,9 @@ export function converse(q: string, base: Base, previous?: Topic): Reply {
       ["Bài 3", "Bài 18", "Bài 25"],
     );
   let faq = exact.indexOf(s);
-  if (faq < 0) faq = base.i;
+  const match =
+    !follow && faq < 0 ? localMatch(q) : undefined;
+  if (faq < 0) faq = match?.faq ?? (match?.message ? -1 : base.i);
   if (faq < 0) {
     const aliases: [RegExp, number][] = [
       [
@@ -213,8 +230,8 @@ export function converse(q: string, base: Base, previous?: Topic): Reply {
     ? previous.lesson
     : faq >= 0
       ? faqLessons[faq]
-      : term?.lesson || base.lesson || hit?.id || 0;
-  if (base.level === 2 && !resume && faq < 0 && !term) return base;
+      : term?.lesson || match?.lesson || base.lesson || hit?.id || 0;
+  if (base.level === 2 && !resume && faq < 0 && !term && !match) return base;
   if (!lesson || !lessons[lesson - 1]) return base;
   const row = cards[lesson - 1],
     activity = app[lesson - 1],
@@ -231,6 +248,7 @@ export function converse(q: string, base: Base, previous?: Topic): Reply {
       ". " +
       activity[0];
   else if (resume && /van dung/.test(s)) message = row[6] + ".";
+  else if(resume && /vi du|chua hieu|noi ro hon/.test(s) && lesson===4)message="Khi tắm nước ấm, em có thấy gương mờ đi không? Hơi nước gặp mặt gương mát hơn, tạo thành những giọt nước li ti. Đó cũng là sự ngưng tụ."
   else if (resume && s === "tom tat")
     message = book.summary || row.slice(1, 3).join(". ") + ".";
   else if (resume)
@@ -240,20 +258,27 @@ export function converse(q: string, base: Base, previous?: Topic): Reply {
         : activity[0] + " " + row[7].split(">").join(" → ") + ".";
   else if (faq >= 0) message = notes[faq][0];
   else if (term) message = term.pair.replace(":", " — ") + ".";
+  else if (match?.message) message = match.message;
   else if (s === clean(row[0])) message = activity[0];
   else if (base.lesson)
     message = base.message.replace(/^Học liệu chờ duyệt · Bài \d+\. /, "");
   else return base;
   return {
     ...plain(message),
-    analysis: base.analysis || base.reason,
+    analysis: match
+      ? "Tìm câu trả lời trong học liệu"
+      : base.analysis || base.reason,
     i: faq,
     lesson,
     topic: { lesson, faq, quiz },
     ideas: quiz
       ? ["Đáp án"]
       : resume
-        ? ["Tóm tắt", "Vận dụng", "Đố em"]
+        ? [
+            "Tóm tắt",
+            "Vận dụng",
+            choice >= 0 || s === "dap an" ? "Câu hỏi tiếp theo" : "Đố em",
+          ]
         : ["Cho em ví dụ", "Đố em", "Vận dụng"],
     choices: quiz ? quizOptions(lesson) : undefined,
   };
@@ -268,7 +293,7 @@ export function studyCommand(q: string, t?: Topic) {
     .trim()
     .replace(/[?!.]+$/, "");
   return (
-    /^(cho em vi du|vi du|em chua hieu|giai thich lai|noi ro hon|tom tat|van dung|do em|dap an|cau do|do vui|thu suc)$/.test(
+    /^(cho em vi du|vi du|em chua hieu|giai thich lai|noi ro hon|tom tat|van dung|do em|dap an|cau do|do vui|thu suc|cau hoi tiep theo|do cau khac|do vui khoa hoc)$/.test(
       key,
     ) ||
     (!!t?.quiz && app[t.lesson - 1].slice(2).includes(q))

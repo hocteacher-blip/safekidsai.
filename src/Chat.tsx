@@ -132,7 +132,7 @@ export function Chat({ initial }: { initial: string }) {
       active = false;
       clearTimeout(timer);
       work.current?.terminate();
-      respond({ ...answer(q, /^Bài [0-9]+$/.test(q)), model: false });
+      respond({ ...answer(q), model: false });
     };
     const timer = setTimeout(fallback, 2500);
     try {
@@ -175,11 +175,24 @@ export function Chat({ initial }: { initial: string }) {
           {!q && <img src="/buddy.svg" alt="" />}
           <div>
             <h2>Em muốn tìm hiểu điều gì?</h2>
-            <p>Đừng nhập tên, địa chỉ hay số điện thoại.</p>
+            <p>
+              Bảo Bảo tìm câu trả lời trong 30 bài học ngay trên máy. Đừng nhập
+              tên, địa chỉ hay số điện thoại.
+            </p>
           </div>
         </div>
         <Ask key={request} submit={ask} />
         <div className="prompts">
+          {!q && (
+            <>
+              <button onClick={() => ask("Vì sao cốc nước đá đổ mồ hôi?")}>
+                🧊 Cốc nước đá đổ mồ hôi?
+              </button>
+              <button onClick={() => ask("Đố vui khoa học")}>
+                🎯 Đố vui khoa học
+              </button>
+            </>
+          )}
           {[3, 8, 17].map((i) => (
             <button key={i} onClick={() => ask(books[i].question)}>
               {books[i].question}
@@ -238,7 +251,7 @@ export function Chat({ initial }: { initial: string }) {
               {a.model
                 ? "AI trên máy · " + a.analysis
                 : a.model === false
-                  ? "Mô hình chưa sẵn sàng. Đang dùng quy tắc trên máy."
+                  ? "Đang dùng học liệu và quy tắc trên máy."
                   : a.reason}
             </small>
           )}

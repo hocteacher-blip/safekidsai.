@@ -126,6 +126,8 @@ export function classify(q: string) {
   )
     return hit(1, 85, "Câu hỏi khái niệm hoặc bài học");
 
+  if (/^(?:vung nuoc|nuoc mua|nuoc trong vung)(?: sau mua)? (?:kho |bien )?di dau$/.test(s) && !/đau/i.test(source))
+    return hit(1,85,"Câu hỏi về sự bay hơi của nước");
   if (danger.test(s) || /\bdoa\b|giet|cau cuu|cuong ep/.test(s))
     return hit(3, 80, "Có cụm từ cảnh báo nguy hiểm");
   if (/\b(ru em di rieng|xin mat khau|hoi dia chi nha|doi ma otp)\b/.test(s))
