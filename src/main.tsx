@@ -64,6 +64,7 @@ const labels = [
   "Ngoại tuyến",
   "Quyền riêng tư",
   "Kiểm chứng",
+  "Vinh danh",
 ];
 const urls = [
   "/",
@@ -81,6 +82,7 @@ const urls = [
   "/offline",
   "/rieng-tu",
   "/kiem-chung",
+  "/vinh-danh",
 ];
 const icons = [
   House,
@@ -98,6 +100,7 @@ const icons = [
   Wifi,
   LockKeyhole,
   BookCheck,
+  Trophy,
 ];
 function Home({ send }: { send: (q: string) => void }) {
   return (
@@ -322,7 +325,8 @@ function App() {
             SOS 111
           </Link>
         )}
-        {labels.map((label, i) => {
+        {[0,1,2,3,4,5,6,15,7,8,9,10,11,12,13,14].map((i) => {
+          const label = labels[i];
           const I = icons[i];
           return (
             <div key={label}>
@@ -531,7 +535,7 @@ function App() {
             )}
             {error && <p role="alert">Không thể cập nhật bộ nhớ trên máy.</p>}
           </Suspense>
-          {n===11&&<Honor/>}<VisitorCounter path={path} />
+          {(n===11 || n===15)&&<Honor/>}<VisitorCounter path={path} />
           <footer className="skFoot"><div className="skMotto"><strong>SAFE KIDS AI · Hiểu cơ thể mình, tự tin lớn lên</strong><span>Cùng Bảo Bảo học cách chăm sóc bản thân, tôn trọng ranh giới và tìm người lớn tin cậy khi cần giúp đỡ.</span></div>
             SAFE KIDS AI V3 · Trường Tiểu học Quang Trung · Nhóm tác giả các bạn học sinh lớp 5A5 cơ sở 2
             <br />
