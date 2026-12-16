@@ -22,7 +22,7 @@ self.onmessage = async ({
         p < base.level && p !== 0
           ? base.reason
           : p === 0
-            ? "Máy chưa phân biệt được ý của câu. Bảo dùng quy tắc hỗ trợ."
+            ? "Máy chưa phân biệt được ý của câu. Bảo Bảo dùng quy tắc hỗ trợ."
             : reason,
       model: true,
     });

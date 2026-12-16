@@ -12,3 +12,10 @@
 #vinh-danh summary{font-size:.94rem;cursor:pointer}#vinh-danh details{padding:12px;margin-bottom:0}
 .award progress{width:100%;margin-top:12px}
 @media(max-width:480px){.honorRow{font-size:.85rem}.periods button{font-size:.8rem}.honorTitle h2{font-size:1.13rem}}
+#vinh-danh .periods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#vinh-danh .periods button:last-child{background:#fff0bb;color:#814007;border:1px solid #f4b728}
+#vinh-danh .periods button:last-child[aria-pressed=true]{background:#ffcf47;color:#673400;box-shadow:0 3px #e59b00}
+.hall{margin-top:20px}.hall h3{color:var(--ink)}.hall p{font-size:.9rem}
+.monthCard{padding:12px;margin-top:14px;border-radius:16px;border:1px solid var(--line)}
+.monthCard h4{font-weight:800;color:var(--blue);margin:0 0 6px}
+@media(max-width:540px){#vinh-danh .periods{grid-template-columns:1fr 1fr}.monthCard{padding:8px}.monthCard .honorRow{padding:8px 4px}}

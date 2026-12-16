@@ -138,7 +138,7 @@ export default function Course({ topic }: { topic: number }) {
                       ].join(". ")}
                     />
                     <Link to={"/tro-ly?bai=" + x.id}>
-                      Hỏi Bảo về bài {x.id}
+                      Hỏi Bảo Bảo về bài {x.id}
                     </Link>
                     <h4>Luyện tập và tự đánh giá</h4>
                     <Run

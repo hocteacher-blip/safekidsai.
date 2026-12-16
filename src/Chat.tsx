@@ -1,6 +1,12 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { Send, PhoneCall } from "lucide-react";
+import {
+  studyCommand,
+  converse,
+  type Reply,
+  type Topic,
+} from "./engines/dialog";
 import { answer } from "./engines/ai";
 import { classify } from "./engines/safety";
 import { books } from "./engines/knowledge";
@@ -79,12 +85,12 @@ export function Chat({ initial }: { initial: string }) {
   const id = Number(new URLSearchParams(window.location.search).get("bai"));
   const [q, set] = useState(id >= 1 && id <= 30 ? "Bài " + id : initial),
     [request, restart] = useState(0),
-    [a, show] = useState<
-      ReturnType<typeof answer> & { model?: boolean; analysis?: string }
-    >(),
+    [a, show] = useState<Reply>(),
+    context = useRef<Topic | undefined>(undefined),
     work = useRef<Worker | null>(null);
   useEffect(() => {
     const reset = () => {
+      context.current = undefined;
       work.current?.terminate();
       show(undefined);
       set("");
@@ -99,18 +105,34 @@ export function Chat({ initial }: { initial: string }) {
   }, []);
   useEffect(() => {
     if (!q) return;
-    const rule = classify(q);
-    if (rule.level !== 1) {
-      show(answer(q, false));
-      if (rule.level === 3) return;
+
+    const respond = (base: Reply) => {
+      const next = converse(q, base, context.current);
+      context.current = next.topic;
+      show(next);
+    };
+    if (studyCommand(q, context.current)) {
+      respond({
+        ...answer(q, false),
+        level: 1,
+        analysis: "Luyện tập trên máy",
+      });
+      return;
     }
+    const rule = classify(q);
+    if (rule.level === 3) {
+      context.current = undefined;
+      show(answer(q, false));
+      return;
+    }
+    if (rule.level === 2 && rule.score !== 30) show(answer(q, false));
     let active = true;
     const fallback = () => {
       if (!active) return;
       active = false;
       clearTimeout(timer);
       work.current?.terminate();
-      show({ ...answer(q, /^Bài [0-9]+$/.test(q)), model: false });
+      respond({ ...answer(q, /^Bài [0-9]+$/.test(q)), model: false });
     };
     const timer = setTimeout(fallback, 2500);
     try {
@@ -122,7 +144,7 @@ export function Chat({ initial }: { initial: string }) {
         if (!active) return;
         active = false;
         clearTimeout(timer);
-        show(e.data);
+        respond(e.data);
         w.terminate();
       };
       w.onerror = fallback;
@@ -139,6 +161,7 @@ export function Chat({ initial }: { initial: string }) {
     };
   }, [q, request]);
   function ask(s: string) {
+    if (!s) context.current = undefined;
     window.speechSynthesis?.cancel();
     show(undefined);
     set(s);
@@ -152,9 +175,7 @@ export function Chat({ initial }: { initial: string }) {
           {!q && <img src="/buddy.svg" alt="" />}
           <div>
             <h2>Em muốn tìm hiểu điều gì?</h2>
-            <p>
-              Đừng nhập tên, địa chỉ hay số điện thoại.
-            </p>
+            <p>Đừng nhập tên, địa chỉ hay số điện thoại.</p>
           </div>
         </div>
         <Ask key={request} submit={ask} />
@@ -173,13 +194,23 @@ export function Chat({ initial }: { initial: string }) {
             <div className="replyTitle">
               <span>{["", "Xanh · ", "Vàng · ", "Đỏ · "][a.level]}</span>
               {a.level === 1
-                ? "Bảo trả lời"
+                ? "Bảo Bảo trả lời"
                 : a.level === 3
                   ? "Tìm người lớn giúp ngay"
                   : "Cùng tìm sự hỗ trợ"}
             </div>
           )}
           <p>{a?.message ?? "Đang tìm bài…"}</p>
+          {a?.topic && <small>Gợi ý học tập · Chờ giáo viên thẩm định</small>}
+          {a?.ideas && (
+            <div className="prompts">
+              {[...(a.choices ?? []), ...a.ideas].map((x) => (
+                <button key={x} onClick={() => ask(x)}>
+                  {x}
+                </button>
+              ))}
+            </div>
+          )}
           {a?.level === 1 && !!a.lesson && (
             <p>
               <Link to={"/khoa-hoc#bai-" + a.lesson}>

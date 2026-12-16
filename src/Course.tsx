@@ -16,6 +16,6 @@ return list.length?<div key={name}><h3>{i+1}. {name}</h3>{list.map(x=><details k
 <ol className="flow">{x.steps.map((s,k)=><li key={s}>{k?'→ ':''}{s}</li>)}</ol>
 {x.sections.map(s=><div key={s.title}><h4>{s.title}</h4>{s.body}</div>)}<h4>Kiến thức trọng tâm và ví dụ</h4>{x.pairs.map(([a,b])=><p key={a}><b>{a}</b> · {b}</p>)}<h4>Ghi nhớ</h4>{x.summary} {x.reason}<h4>Vận dụng</h4>{x.practice||x.task}<p>Ví dụ · {x.situation} {x.solution}.</p><p>Mở rộng · {x.practice?x.task:'Vẽ lại sơ đồ và giải thích từng mũi tên cho bạn.'}</p>
 <Reader text={[x.title,x.start,...x.sections.map(s=>s.body),x.core,x.reason,x.summary,x.task].join('. ')}/>
-<Link to={'/tro-ly?bai='+x.id}>Hỏi Bảo về bài {x.id}</Link>
+<Link to={'/tro-ly?bai='+x.id}>Hỏi Bảo Bảo về bài {x.id}</Link>
 <h4>Luyện tập và tự đánh giá</h4><Run items={bank.filter(q=>q.lesson===x.id).filter((_,i)=>[1,6,8].includes(i))}/><Complete id={x.id}/><p>Nguồn danh mục · SGK tr. {x.sgk} · SGV tr. {x.sgv}</p></>}</details>)}</div>:null})}</section>}
 

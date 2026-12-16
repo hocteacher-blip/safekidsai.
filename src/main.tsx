@@ -116,13 +116,13 @@ function Home({ send }: { send: (q: string) => void }) {
 <g stroke="white" strokeWidth="3" strokeLinejoin="round" fill="#ffcf25"><path d="m304 18 8 13 15 2-10 12 3 15-15-7-14 7 2-15-11-11 15-3Z"/><path d="m129 120 7 15 15 6-15 6-7 15-6-15-15-6 15-6Z"/></g>
 <path d="M150 44l12 12m214 121 10-13" stroke="#ff6092" strokeWidth="9" strokeLinecap="round"/>
 </svg>
-        <img src="/buddy.svg" alt="Robot Bảo vẫy tay" />
+        <img src="/buddy.svg" alt="Robot Bảo Bảo vẫy tay" />
         <div className="intro">
           <span className="badge">
             <Sparkles size={16} /> HỌC CÙNG BẢO
           </span>
           <h1>
-            Chào em, mình là <em>Bảo!</em>
+            Chào em, mình là <em>Bảo Bảo!</em>
           </h1>
           <p>Cùng học Khoa học, hiểu cơ thể và bảo vệ bản thân nhé!</p>
           <Ask submit={send} />
@@ -505,7 +505,7 @@ function App() {
                   Website không ghi âm.
                 </p>
                 <p>
-                  Nếu em chọn gửi điểm, tên, lớp và điểm sẽ hiển thị công khai. Em có thể gỡ tên ở bảng vinh danh trên máy đã gửi. Trình duyệt lưu mã bài hoàn thành và điểm, số lượt luyện và mã
+                  Nếu em chọn gửi điểm, tên, lớp và điểm sẽ hiển thị công khai. Ba hạng cao nhất mỗi tháng được lưu đến ngày 5/9 bắt đầu năm học mới. Trình duyệt lưu mã bài hoàn thành và điểm, số lượt luyện và mã
                   câu sai trên thiết bị. Người dùng chung máy có thể xem. Bộ nhớ
                   ngoại tuyến chỉ giữ tệp ứng dụng. Nhà cung cấp web có thể xử
                   lý IP và đường dẫn tải trang.
@@ -515,7 +515,7 @@ function App() {
             {(n === 11 || n === 13) && (
               <button
                 onClick={() => {
-                  if (confirm("Xóa tiến độ và điểm trên máy? Nếu đã gửi điểm, hãy gỡ tên ở bảng vinh danh trước. Xóa trên máy sẽ mất quyền gỡ tên.")) {
+                  if (confirm("Xóa tiến độ và điểm trên máy? Điểm đã gửi lên bảng vinh danh vẫn được giữ đến hết kỳ.")) {
                     try {
                       localStorage.removeItem("qt-study3");localStorage.removeItem("sk-honor-v1");
                       update([], -1);
@@ -532,10 +532,10 @@ function App() {
             {error && <p role="alert">Không thể cập nhật bộ nhớ trên máy.</p>}
           </Suspense>
           {n===11&&<Honor/>}<VisitorCounter path={path} />
-          <footer className="skFoot"><div className="skMotto"><strong>SAFE KIDS AI · Hiểu cơ thể mình, tự tin lớn lên</strong><span>Cùng Bảo học cách chăm sóc bản thân, tôn trọng ranh giới và tìm người lớn tin cậy khi cần giúp đỡ.</span></div>
+          <footer className="skFoot"><div className="skMotto"><strong>SAFE KIDS AI · Hiểu cơ thể mình, tự tin lớn lên</strong><span>Cùng Bảo Bảo học cách chăm sóc bản thân, tôn trọng ranh giới và tìm người lớn tin cậy khi cần giúp đỡ.</span></div>
             SAFE KIDS AI V3 · Trường Tiểu học Quang Trung · Nhóm tác giả các bạn học sinh lớp 5A5 cơ sở 2
             <br />
-            Bảo không thay thế người lớn, giáo viên, bác
+            Bảo Bảo không thay thế người lớn, giáo viên, bác
             sĩ hoặc chuyên gia bảo vệ trẻ em.{" "}
             <Link to="/sos">Cần giúp đỡ?</Link>
           </footer>
